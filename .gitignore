@@ -18,3 +18,6 @@ core/authorized_keys2
 
 # k8s Secrets
 k8s/secrets.yaml
+
+# poolmanager.conf backups
+core/poolmanager/*.bak
